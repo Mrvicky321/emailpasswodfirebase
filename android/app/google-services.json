@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "953833028544",
+    "project_id": "emailpassword-f469c",
+    "storage_bucket": "emailpassword-f469c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953833028544:android:eb501bb5ecee09c6182625",
+        "android_client_info": {
+          "package_name": "com.example.emailpasswodfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhIgAxZb1sqVvlp7un2dWELNG8PqUnl_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
